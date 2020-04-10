@@ -1,4 +1,4 @@
-# Welcome to the binIchNormal wiki!
+# MockUps
 ***
 # Main menu
 ![MainMenu](https://cdn.discordapp.com/attachments/691302530675769386/694646730662084668/Start.png)
